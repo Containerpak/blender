@@ -4,7 +4,7 @@
   "name": "Blender",
   "description": "Create 3D models, animations, renders and video projects.",
   "version": "5.0.1",
-  "image": "ghcr.io/containerpak/blender@sha256:63e81b57932f9ffa593fdb0fe7c7d15ce69dd797eda5997cb879831bf8021a9b",
+  "image": "ghcr.io/containerpak/blender@sha256:4577a7881c271ec84ce98afb359d52cb7d1e6e31b83f40490bb4d977b9e1925d",
   "binaries": [
     "/usr/bin/blender"
   ],
